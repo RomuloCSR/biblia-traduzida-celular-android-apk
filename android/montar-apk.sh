@@ -1,16 +1,16 @@
 #!/bin/bash
-# Bíblia Traduzida 1.0: monta o APK no WSL Ubuntu, numa cópia em ~/kc-traduzida-apk-android
+# Bíblia Traduzida 1.1: monta o APK no WSL Ubuntu, numa cópia em ~/kc-traduzida-apk-android
 # (o build fica fora da pasta do Windows). Assinatura: o mesmo jeito do Quiz Bíblico e do
 # APK ARC-1911 (chave debug padrão do Android SDK desta máquina, em ~/.android).
 # A versão (versionName/versionCode) fica em android/app/build.gradle.kts.
 # Uso (PowerShell, na pasta deste repositório):
 #   wsl -e bash android/montar-apk.sh
-# Saída: release-1.0/BibliaTraduzida.apk (fora do git)
+# Saída: release-1.1/BibliaTraduzida.apk (fora do git)
 set -euo pipefail
 RAIZ="$(cd "$(dirname "$0")/.." && pwd)"  # raiz deste repositório, onde quer que esteja
 ORIGEM="$RAIZ"
 COPIA="$HOME/kc-traduzida-apk-android"
-SAIDA="$RAIZ/${1:-release-1.0}"
+SAIDA="$RAIZ/${1:-release-1.1}"
 NOME="${2:-BibliaTraduzida.apk}"
 SDK="$HOME/android-sdk"
 
