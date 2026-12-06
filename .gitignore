@@ -1,0 +1,8 @@
+# Arquivo pronto, capturas e builds: ficam fora do git
+release-1.0/
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+*.apk
+__pycache__/
