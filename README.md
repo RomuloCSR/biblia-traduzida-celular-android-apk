@@ -36,6 +36,7 @@ https://github.com/RomuloCSR/biblia-traduzida-celular-android-apk/releases/lates
 ## O que o aplicativo faz
 
 * Os 66 livros da Bíblia Traduzida, do inglês (WEB, domínio público) para o português do Brasil, com ajuda de IA.
+* Toque no ícone da Bíblia (ou no título) no topo para voltar ao início, a lista dos livros.
 * Antigo e Novo Testamento, livros, capítulos e versículos. Botões **Anterior** e **Próximo**, ou deslize o dedo para os lados.
 * Letra maior ou menor (**A−** e **A+**).
 * **Copiar** e **Enviar** o capítulo ou só os versículos marcados (toque no versículo para marcar). Envie pelo WhatsApp.
@@ -80,9 +81,9 @@ wsl -e bash android/montar-apk.sh
 powershell -ExecutionPolicy Bypass -File ferramentas\testes.ps1
 ```
 
-O conferidor tem que dizer `RESULTADO: OK, iguais`. O APK sai em `release-1.0\BibliaTraduzida.apk` (fora do git),
+O conferidor tem que dizer `RESULTADO: OK, iguais`. O APK sai em `release-1.1\BibliaTraduzida.apk` (fora do git),
 assinado com a chave debug do Android SDK, e o `montar-apk.sh` mostra a assinatura, o pacote e o SHA-256.
 
-ID do aplicativo: `br.app.biblialivre.bibliatraduzida` (instala junto com os outros aplicativos da Bíblia). Versão 1.0.
+ID do aplicativo: `br.app.biblialivre.bibliatraduzida` (instala junto com os outros aplicativos da Bíblia). Versão 1.1.
 
 Licença: [CC0 1.0](LICENSE) (domínio público).

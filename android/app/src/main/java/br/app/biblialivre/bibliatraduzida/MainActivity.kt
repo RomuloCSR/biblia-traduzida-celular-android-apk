@@ -15,7 +15,7 @@ import android.webkit.WebView
 import android.webkit.WebViewClient
 
 /**
- * Bíblia Traduzida 1.0: uma tela só, com WebView que abre a tela única do leitor
+ * Bíblia Traduzida 1.1: uma tela só, com WebView que abre a tela única do leitor
  * (assets/ui/index.html, copiada de ui/ no build). Sem internet.
  * - JavaScript e DOM storage ligados (localStorage guarda o último capítulo, a letra, a cor e o modo).
  * - Ponte BibliaApp: copiar(texto) e compartilhar(titulo, texto) para o Copiar e o Enviar.
